@@ -2,6 +2,9 @@
 
 Exploratory data analysis of every NBA Finals from 1950 to 2018 and of the regular-season MVP award from 1956 to 2018, using **pandas** and **matplotlib**.
 
+## About this project. 
+
+This is my first data analysis project, and I chose a topic close to my heart: basketball is one of my passions, so exploring the history of the NBA felt like the natural place to start. I built it to practise the core steps of working with a real dataset in Python: loading and cleaning the data, handling missing values, grouping and aggregating, and turning the results into charts.
 The notebook answers a few simple questions:
 
 - Which franchises have won the most championships?
